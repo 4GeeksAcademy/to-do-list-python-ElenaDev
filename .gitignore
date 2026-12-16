@@ -11,3 +11,6 @@ venv/
 
 # OS / editor
 .DS_Store
+
+# Datos del usuario (los genera main.py)
+todos.csv
